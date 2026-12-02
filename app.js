@@ -890,8 +890,6 @@
   $$('dialog').forEach(d => d.addEventListener('click', ev => { if (ev.target === d) d.close(); }));
   $$('[data-ic]').forEach(el => { el.innerHTML = ic(el.dataset.ic, +el.dataset.size || 22); });
   const sy = $('#sync'); if (sy) sy.onclick = storageDialog;
-  const logo = $('.sp-photo img'), mini = $('#logoMini');
-  if (logo && mini) { const set = () => { mini.src = logo.src; mini.hidden = false; }; if (logo.complete && logo.naturalWidth) set(); else logo.addEventListener('load', set); }
   render();
   renderStatus();
   initCloud();
